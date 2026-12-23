@@ -4,17 +4,27 @@ Dashboard interactivo de inteligencia competitiva para **Piezas y Servicio** de 
 
 ---
 
+## Enlaces Directos por Marca (GitHub Pages)
+
+* **Dashboard Maestro (Todas las marcas):** https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/
+* **Nissan:** https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/nissan.html
+* **Toyota:** https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/toyota.html
+* **Chrysler:** https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/chrysler.html
+* **Autocentro Más:** https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/autocentro-mas.html
+
+---
+
 ## Cobertura del Monitoreo (39 Entidades)
 
 Los **5 Quick Lubes y Auto Parts cercanos** (*Pep Boys PR, Advance Auto Parts PR, Hi-Tech Auto Care, El Túnel Quick Lube y Meineke Car Care PR*) se muestran integrados dentro de cada marca para facilitar la comparación directa lado a lado.
 
-| Marca | Entidades Monitoreadas | Acceso Directo |
+| Marca | Entidades Monitoreadas | Enlace Directo |
 |---|---|---|
-| **Todas (Consolidado)** | 39 entidades únicas (sin duplicados) | `index.html` |
-| **Nissan** | Autocentro Nissan + 6 dealers Nissan + 5 Quick Lubes/Auto Parts (12) | `nissan.html` |
-| **Toyota** | Autocentro Toyota + 7 dealers Toyota + 5 Quick Lubes/Auto Parts (13) | `toyota.html` |
-| **Chrysler** | Autocentro Chrysler + 6 dealers CDJR/Mopar + 5 Quick Lubes/Auto Parts (12) | `chrysler.html` |
-| **Autocentro Más** | Autocentro Más + 4 dealers de lujo + 7 multimarca + 5 Quick Lubes/Auto Parts (17) | `autocentro-mas.html` |
+| **Todas (Consolidado)** | 39 entidades únicas (sin duplicados) | [Abrir Maestro](https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/) |
+| **Nissan** | Autocentro Nissan + 6 dealers Nissan + 5 Quick Lubes/Auto Parts (12) | [Abrir Nissan](https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/nissan.html) |
+| **Toyota** | Autocentro Toyota + 7 dealers Toyota + 5 Quick Lubes/Auto Parts (13) | [Abrir Toyota](https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/toyota.html) |
+| **Chrysler** | Autocentro Chrysler + 6 dealers CDJR/Mopar + 5 Quick Lubes/Auto Parts (12) | [Abrir Chrysler](https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/chrysler.html) |
+| **Autocentro Más** | Autocentro Más + 4 dealers de lujo + 7 multimarca + 5 Quick Lubes/Auto Parts (17) | [Abrir Autocentro Más](https://axisautomotivelab.github.io/Dashboard-Competencia-Servicio/autocentro-mas.html) |
 
 ---
 
