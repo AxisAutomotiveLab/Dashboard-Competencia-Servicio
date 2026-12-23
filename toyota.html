@@ -739,9 +739,9 @@
     };
 
     const EVAL_META = {
-      LEAD: { label: "Ventaja Autocentro", pill: "ok",  row: "r-g" },
-      EVEN: { label: "Paridad",            pill: "mid", row: "r-o" },
-      HIGH: { label: "Brecha / Atención",  pill: "up",  row: "r-r" }
+      LEAD: { label: "Lideramos / Promo propia",         pill: "ok",  row: "r-g" },
+      EVEN: { label: "Sin cupón agresivo",               pill: "mid", row: "r-o" },
+      HIGH: { label: "Rival con cupón / precio agresivo", pill: "up",  row: "r-r" }
     };
 
     function esc(s) {
@@ -843,9 +843,9 @@
         sel.dataset.mode = "pos";
         sel.innerHTML =
           '<option value="ALL">Todas</option>' +
-          '<option value="HIGH">Brecha / Atención</option>' +
-          '<option value="EVEN">Paridad</option>' +
-          '<option value="LEAD">Ventaja Autocentro</option>';
+          '<option value="HIGH">Rival con cupón / precio agresivo</option>' +
+          '<option value="EVEN">Sin cupón agresivo</option>' +
+          '<option value="LEAD">Lideramos / Promo propia</option>';
         sel.value = prevP;
       }
     }
@@ -969,9 +969,9 @@
 
       renderKPIs([
         { l: "Entidades monitoreadas", v: allActors.length, s: "Autocentro " + ownActors + " · competencia " + (allActors.length - ownActors) },
-        { l: "Ofertas web vigentes", v: webScoped.length, s: "cupones y programas verificados" },
-        { l: "Anuncios Meta activos", v: metaScoped.length, s: "pautas activas de servicio y piezas" },
-        { l: "Brechas competitivas", v: highCount, s: leadCount + " frentes donde Autocentro lidera" }
+        { l: "Ofertas web vigentes", v: webScoped.length, s: "cupones y programas de taller" },
+        { l: "Anuncios Meta activos", v: metaScoped.length, s: "pautas activas de taller y piezas" },
+        { l: "Frentes con presión rival", v: highCount, s: leadCount + " frentes donde Autocentro lidera" }
       ]);
 
       document.getElementById("notaBanner").innerHTML = activeBrand === "all" || activeBrand === "nissan" || activeBrand === "toyota"
@@ -1018,9 +1018,9 @@
         return '<div class="bar-row">' +
           '<div class="bar-lbl" title="' + esc(cat) + '">' + esc(cat) + '</div>' +
           '<div class="bar-track tall">' +
-            (pl ? '<div class="seg-fill" style="width:' + pl + '%;background:#059669;" title="Ventaja: ' + l + ' (' + pl + '%)">' + (pl >= 14 ? pl + '%' : '') + '</div>' : '') +
-            (pe ? '<div class="seg-fill" style="width:' + pe + '%;background:#D97706;" title="Paridad: ' + e + ' (' + pe + '%)">' + (pe >= 14 ? pe + '%' : '') + '</div>' : '') +
-            (ph ? '<div class="seg-fill" style="width:' + ph + '%;background:#DC2626;" title="Brecha: ' + h + ' (' + ph + '%)">' + (ph >= 14 ? ph + '%' : '') + '</div>' : '') +
+            (pl ? '<div class="seg-fill" style="width:' + pl + '%;background:#059669;" title="Lideramos / Promo propia: ' + l + ' (' + pl + '%)">' + (pl >= 14 ? pl + '%' : '') + '</div>' : '') +
+            (pe ? '<div class="seg-fill" style="width:' + pe + '%;background:#D97706;" title="Sin cupón agresivo: ' + e + ' (' + pe + '%)">' + (pe >= 14 ? pe + '%' : '') + '</div>' : '') +
+            (ph ? '<div class="seg-fill" style="width:' + ph + '%;background:#DC2626;" title="Rival con cupón/precio agresivo: ' + h + ' (' + ph + '%)">' + (ph >= 14 ? ph + '%' : '') + '</div>' : '') +
           '</div>' +
           '<div class="bar-val">' + tot + '</div>' +
         '</div>';
@@ -1029,17 +1029,17 @@
       var chartsHtml =
         '<div class="grid2">' +
           '<div class="card" style="margin-bottom:0;">' +
-            '<h3>Actividad detectada por entidad</h3>' +
-            '<div class="hint">Ofertas web (w) + anuncios activos en Meta (m). En azul con ★: entidades de Grupo Autocentro.</div>' +
+            '<h3>Quién está anunciando más (Web + Meta)</h3>' +
+            '<div class="hint">Cantidad de ofertas web (w) + anuncios activos en Meta (m). En azul con ★: talleres de Grupo Autocentro.</div>' +
             '<div class="bar-list">' + barHtml + '</div>' +
           '</div>' +
           '<div class="card" style="margin-bottom:0;">' +
-            '<h3>Balance competitivo por categoría</h3>' +
-            '<div class="hint">Distribución de ofertas y cupones según nivel de presión competitiva.</div>' +
+            '<h3>¿Dónde aprieta más la competencia? (por servicio)</h3>' +
+            '<div class="hint">Porcentaje de ofertas en cada categoría según presión. El número a la derecha es el total de ofertas.</div>' +
             '<div class="legend">' +
-              '<span class="leg-item"><span class="leg-sq" style="background:#059669;"></span>Ventaja Autocentro</span>' +
-              '<span class="leg-item"><span class="leg-sq" style="background:#D97706;"></span>Paridad</span>' +
-              '<span class="leg-item"><span class="leg-sq" style="background:#DC2626;"></span>Brecha / Presión</span>' +
+              '<span class="leg-item"><span class="leg-sq" style="background:#059669;"></span>Lideramos / Promo propia</span>' +
+              '<span class="leg-item"><span class="leg-sq" style="background:#D97706;"></span>Sin cupón agresivo</span>' +
+              '<span class="leg-item"><span class="leg-sq" style="background:#DC2626;"></span>Rival con cupón / precio agresivo</span>' +
             '</div>' +
             '<div class="bar-list">' + segHtml + '</div>' +
           '</div>' +
@@ -1184,8 +1184,8 @@
 
       renderKPIs([
         { l: "Ofertas en websites", v: list.length, s: "nuestras " + ownCnt + " · competencia " + compCnt },
-        { l: "Alta presión / cupón", v: highCnt, s: "rivales con precio gancho agresivo" },
-        { l: "Ventaja Autocentro", v: leadCnt, s: "frentes donde lideramos propuesta" },
+        { l: "Rivales con cupón / precio", v: highCnt, s: "ofertas agresivas de competencia" },
+        { l: "Lideramos / Promo propia", v: leadCnt, s: "ofertas activas de Autocentro" },
         { l: "Mes de vigencia", v: DATA.mes_actual || "Diciembre 2026", s: "corte " + DATA.fecha }
       ]);
 
